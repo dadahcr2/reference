@@ -1,7 +1,8 @@
 ---
 link: https://fingersoft.com/news/2026/12/08/patch-notes-hcr2-v1-77-0/
+tag: Patchnotes
 header:
-  teaser:
+  teaser: https://fingersoft.com/app/uploads/2026/12/hcr2_newsplash_driftmas2-edited-1200x799.png
 ---
 Ooh, wah-ah-ah-ah - Get down with the D-Forcer!🗣️ That and plenty more rolling out in the latest update!
 
